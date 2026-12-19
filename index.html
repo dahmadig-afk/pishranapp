@@ -21,7 +21,7 @@ header .wrap{max-width:none;padding-inline:28px;display:flex;align-items:center;
 .brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto}
 header .brand>div{display:flex;align-items:baseline;gap:10px} header .brand br{display:none}
 .brand strong{font:400 24px/1 Lalezar,Vazirmatn,sans-serif}
-.brand small{font:700 10px Montserrat,sans-serif;letter-spacing:3px;color:var(--mint);direction:ltr}
+.brand small{font:500 12px Vazirmatn,sans-serif;letter-spacing:.4px;color:var(--mint);direction:ltr} .brand small b{font-weight:900;font-size:1.15em}
 .brand strong .app{font-size:.55em;margin-inline-start:8px;color:var(--mint)}
 .brand small .app{font-size:.75em;letter-spacing:1px}
 nav{display:flex;gap:22px;flex-wrap:wrap;font-size:17px;font-weight:600}
@@ -76,13 +76,11 @@ input,textarea{width:100%;font:inherit;background:var(--bg);color:var(--ink);bor
 footer .fcontact{width:100%;font-size:15px;display:flex;gap:10px;flex-wrap:wrap;color:#cfe0e8} footer .fcontact .tg{color:var(--mint)}
 footer .stats{width:100%;font-size:13px;display:flex;gap:10px;font-variant-numeric:tabular-nums} footer .stats b{color:var(--mint)}
 
-#cartfab{position:fixed;inset-inline-start:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;font:800 15px Vazirmatn,sans-serif;padding:12px 18px;border:0;border-radius:999px;color:var(--on-accent);background:linear-gradient(145deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#000));box-shadow:0 5px 0 rgba(0,0,0,.25),0 14px 24px -8px rgba(0,0,0,.5);cursor:pointer}
-#cartfab b{display:inline-block;min-width:22px;padding:0 6px;margin-inline-start:6px;border-radius:99px;background:#fff;color:#0e2230;text-align:center}
 #cartdlg{width:min(640px,96vw);padding:0} #cartdlg .dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1}
 #cartdlg h3{margin:0;font:400 24px/1.4 Lalezar,Vazirmatn,sans-serif} #cartdlg .cbody{padding:16px 18px 20px} #cartdlg p{text-align:start}
 footer .fcol h3{margin:0 0 6px;font:400 24px/1.4 Lalezar,Vazirmatn,sans-serif;color:#fff} footer .fname{font-weight:800;color:#fff;margin-bottom:6px} footer .fname small{font-weight:400;color:#9fb3c2;margin-inline-start:8px}
 footer .fcol{display:grid;gap:8px;min-width:0} footer .fbrand{display:grid;gap:6px} footer .fcontact a{text-decoration:none}
-footer .wrap{align-items:flex-start;padding-bottom:84px} footer .stats{width:100%;border-top:1px solid #ffffff22;padding-top:14px}
+footer .wrap{align-items:center;padding-block:10px;gap:8px 24px} footer .brand{margin:0} footer .brand strong{font-size:20px} footer .fcontact{width:auto;flex:1 1 auto;justify-content:center;align-items:center} footer .stats{width:auto;border:0;padding:0} footer .fname{font-weight:800;color:#fff} footer .fcontact .btn{padding:3px 12px;font-size:12px}
 footer{margin-top:56px;background:var(--deep);color:#9fb3c2}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:24px}
 .count{background:var(--mint);color:#0e2230;border-radius:99px;padding:0 8px;font-weight:800;font-size:12px}
@@ -190,8 +188,8 @@ main h2::after{content:"";display:block;width:72px;height:7px;border-radius:5px;
 <body>
 <div dir="rtl" lang="fa">
 <header><div class="wrap">
-  <div class="brand"><svg class="mark" width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-h)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>پیشران<span class="app">اپ</span></strong><br><small>PISHRAN<span class="app">app</span></small></div></div>
-  <nav aria-label="بخش‌ها"><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a><a href="#services">خدمات</a><a href="#how">روش خرید</a><a href="#cart" data-cart>سبد خرید <span class="count" id="count" hidden></span></a></nav>
+  <div class="brand"><svg class="mark" width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-h)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>پیشران<span class="app">اپ</span></strong><br><small><b>P</b>ishran <b>A</b>pp</small></div></div>
+  <nav aria-label="بخش‌ها"><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a><a href="#services">خدمات</a><a href="#how">روش خرید</a><a href="#cart" data-cart><span aria-hidden="true">🛒</span> سبد خرید <span class="count" id="count" hidden></span></a></nav>
   <time id="clock"></time>
 </div></header>
 <div class="hero"><div class="wrap">
@@ -298,7 +296,6 @@ main h2::after{content:"";display:block;width:72px;height:7px;border-radius:5px;
     <div class="panel tilt"><b>نگهداری و پشتیبانی</b><span>بعد از تحویل هم برای راه‌اندازی و رفع اشکال کنار شما هستیم.</span></div>
   </div>
 </main>
-<button type="button" id="cartfab" data-cart aria-label="باز کردن سبد خرید">🛒 سبد خرید <b id="fabn" hidden></b></button>
 <dialog id="cartdlg" aria-label="سبد خرید"><div class="dh"><h3>سبد خرید و ثبت سفارش</h3><button type="button" class="btn ghost2" id="cartclose">بستن</button></div>
 <div class="cbody"><ul id="cartlist" aria-live="polite"></ul>
       <p id="cartempty" class="note">سبد خالی است. از بخش محصولات «افزودن به سبد» را بزنید.</p>
@@ -316,7 +313,7 @@ main h2::after{content:"";display:block;width:72px;height:7px;border-radius:5px;
 <p id="ordernote" class="note">سفارش شما برای ما ایمیل می‌شود و با شما تماس می‌گیریم. اگر ارسال انجام نشد، «کپی متن سفارش» را بزنید و با شماره‌های پایین صفحه برایمان بفرستید.</p></div></dialog>
 <dialog id="guide" aria-label="راهنمای برنامه"><button type="button" class="btn" id="gclose">بستن</button><h3 id="gtitle"></h3><ol id="gbody"></ol><p class="note">این راهنما خلاصه است. برای آموزش کامل با ما تماس بگیرید.</p></dialog>
 <dialog id="viewer" aria-label="تصویر برنامه"><button type="button" class="btn" id="close">بستن</button><img id="big" alt=""><p id="cap"></p></dialog>
-<footer id="contact"><div class="wrap"><div class="fbrand"><div class="brand"><svg class="mark" width="34" height="34" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-f)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>پیشران<span class="app">اپ</span></strong></div><span>با پیشران کار را جلو ببر</span></div><div class="fcol"><h3>تماس با ما</h3><div class="fname">داوود احمدی <small>مسئول ارتباط</small></div><div class="fcontact"><a class="tg" dir="ltr" href="tel:+989126121862">0912 612 1862</a><a class="tg" dir="ltr" href="tel:+989366121862">0936 612 1862</a><span>تلگرام: <bdi dir="ltr" class="tg">@ahmadi</bdi></span></div><div class="fcontact"><button type="button" class="btn ghost2" id="copyph">کپی شماره‌ها</button><span id="phdone" role="status"></span></div></div><div class="stats">بازدید کل: <b id="vt">—</b> <span>•</span> بازدید امروز: <b id="vd">—</b></div></div></footer>
+<footer id="contact"><div class="wrap"><div class="brand"><svg class="mark" width="30" height="30" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-f)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>پیشران<span class="app">اپ</span></strong><small><b>P</b>ishran <b>A</b>pp</small></div></div><div class="fcontact"><span class="fname">داوود احمدی</span><a class="tg" dir="ltr" href="tel:+989126121862">0912 612 1862</a><a class="tg" dir="ltr" href="tel:+989366121862">0936 612 1862</a><span>تلگرام: <bdi dir="ltr" class="tg">@ahmadi</bdi></span><button type="button" class="btn ghost2" id="copyph">کپی شماره‌ها</button><span id="phdone" role="status"></span></div><div class="stats">بازدید کل: <b id="vt">—</b> <span>•</span> امروز: <b id="vd">—</b></div></div></footer>
 </div>
 <script>
 (function(){
@@ -343,7 +340,6 @@ main h2::after{content:"";display:block;width:72px;height:7px;border-radius:5px;
     });
     $('#cartempty').hidden=ids.length>0;
     $('#count').hidden=!ids.length; $('#count').textContent=n.toLocaleString('fa-IR');
-    $('#fabn').hidden=!ids.length; $('#fabn').textContent=n.toLocaleString('fa-IR');
     $$('.add').forEach(function(b){var on=!!cart[b.dataset.id];b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ در سبد':'افزودن به سبد'});
     persist();
   }
