@@ -29,9 +29,9 @@ nav a{color:#cfe0e8;text-decoration:none} nav a:hover{color:var(--mint)}
 .hero{background:linear-gradient(135deg,#0e2230,#0a5f57);color:#fff}
 .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:10px 32px;align-items:center;padding-block:14px 8px}
 h1{font:400 clamp(24px,3.3vw,38px)/1.45 Lalezar,Vazirmatn,sans-serif;margin:0 0 12px;text-wrap:balance}
-.hero p{color:#cfe0e8;max-width:56ch;margin:0 0 16px;font-size:15px;line-height:1.9}
-.hero .art{display:flex;flex-direction:column;align-items:center;gap:14px}
-.hero .art .mark{width:min(110px,60%);height:auto;filter:drop-shadow(0 18px 28px #0006)}
+.hero p{color:#cfe0e8;max-width:none;margin:0 0 6px;font-size:15px;line-height:1.9}
+.hero .art{display:flex;flex-direction:row;align-items:center;justify-self:end;gap:18px;flex-direction:row-reverse}
+.hero .art .mark{width:150px;height:auto;filter:drop-shadow(0 18px 28px #0006)}
 .slogan{color:var(--mint);font-weight:600}
 .btn{display:inline-block;font:600 14px Vazirmatn,Tahoma,sans-serif;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);border-radius:10px;padding:8px 18px;cursor:pointer;text-decoration:none}
 .hero .btn{background:#7ff0d8;border-color:#7ff0d8;color:#0e2230}
@@ -121,12 +121,13 @@ h1{text-shadow:0 2px 0 #0a5f57,0 4px 0 #084a44,0 10px 18px #0007}
 .hero{overflow:hidden}
 .stage{perspective:800px;display:flex;justify-content:center;width:100%}
 .stage .mark{transform:rotateY(18deg) rotateX(8deg);transition:transform .2s;filter:drop-shadow(-3px 3px 0 #0c7368) drop-shadow(-3px 3px 0 #0a5f57) drop-shadow(-3px 3px 0 #084a44) drop-shadow(-12px 24px 22px #0008)!important}
+.hbtns{grid-column:1/-1;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding-bottom:14px} .hero .hbtns .btn{margin:0}
 .hero .showcase{grid-column:1/-1;position:relative;width:100%;aspect-ratio:21/8;max-height:360px;margin:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 70% 78% at 50% 45%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 70% 78% at 50% 45%,#000 40%,transparent 100%)}
 .showcase img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:14px;opacity:0;transition:opacity 1.6s ease;margin:0}
 .showcase img.on{opacity:.5}
 @media (max-width:860px){.hero .showcase{aspect-ratio:16/9}}
 .floor{width:180px;height:22px;border-radius:50%;background:radial-gradient(#0009,#0000 70%)}
-@media (max-width:860px){.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.request,.hero .wrap{grid-template-columns:1fr}.hero .art{order:-1}.hero .art .mark{width:120px}}
+@media (max-width:860px){.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.request,.hero .wrap{grid-template-columns:1fr}.hero .art{order:-1;justify-self:center}.hero .art .mark{width:96px}.hero .art .slogan{font-size:16px}}
 @media (max-width:700px){header .brand small{display:none}header .wrap{padding-inline:16px}.brand{order:1}#clock{order:2;font-size:11px}nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px;font-size:15px;white-space:nowrap;padding-bottom:4px}}
 @media (max-width:600px){.grid,.groups{grid-template-columns:1fr}.card.wide ul{columns:1}.shots{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1fr}header{position:static}.hero .wrap{padding-block:32px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -147,7 +148,7 @@ header{background:#0e2230d9!important;backdrop-filter:blur(14px) saturate(1.4);-
 .logo3d{left:3%;top:66%;width:112px;transform:rotateX(var(--rx,12deg)) rotateY(var(--ry,-26deg)) translateZ(170px);transition:transform .25s ease-out;filter:drop-shadow(-4px 5px 0 #0a5f57) drop-shadow(-9px 12px 0 #084a44) drop-shadow(-18px 32px 22px #000a);animation:bob 5.5s ease-in-out infinite}
 .logo3d .mark{width:100%;height:auto;filter:none!important}
 @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -12px}}
-.hero .art .slogan{text-align:center;margin-top:6px;font-weight:700;color:var(--mint)}
+.hero .art .slogan{text-align:start;white-space:nowrap;margin:0;font-weight:800;font-size:19px;line-height:1.7;color:var(--mint)}
 .kpis{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 16px 34px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .kpis>div{padding:14px 16px;border-radius:14px;background:linear-gradient(180deg,#ffffff1f,#ffffff0a);border:1px solid #ffffff2e;box-shadow:0 1px 0 #ffffff33 inset,0 8px 0 -3px #0a3f3a,0 18px 26px -10px #0009;backdrop-filter:blur(8px);display:flex;align-items:baseline;gap:10px;transform:perspective(700px) rotateX(6deg)}
 .kpis b{font:400 34px/1 Lalezar,Vazirmatn,sans-serif;color:var(--mint)} .kpis span{color:#cfe0e8;font-size:14px}
@@ -196,11 +197,11 @@ main h2::after{content:"";display:block;width:72px;height:7px;border-radius:5px;
 <div class="hero"><div class="wrap">
   <div>
     <h1>نرم‌افزارهای کاربردی برای کارخانه، کارگاه، فروشگاه و ساختمان<span class="h1b">طراحی سایت، نگهداری و پشتیبانی</span></h1>
-    <p>سامانه‌های مدیریتی و برنامه‌های اکسل پیشران، ساخته‌شده برای کار روزمره‌ی تولید، انبار، فروش و امور مالی.</p>
-    <a class="btn" href="#products">دیدن محصولات</a><a class="btn ghost" href="#services">طراحی سایت و خدمات</a><a class="btn ghost" href="#cart" data-cart>درخواست دمو</a>
+    <p>سامانه‌های مدیریتی و برنامه‌های اکسل برای تولید، انبار، فروش و امور مالی.</p>
   </div>
-  <div class="art"><div class="stage"><svg class="mark" width="220" height="220" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-hero)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="floor"></div><span class="slogan">با پیشران کار را جلو ببر</span></div>
+  <div class="art"><div class="stage"><svg class="mark" width="220" height="220" viewBox="0 0 100 100" role="img" aria-label="نشان پیشران"><defs><linearGradient id="g-hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff0d8"/><stop offset="1" stop-color="#14a090"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="26" fill="url(#g-hero)"/><path d="M32 78V25h24a16 16 0 0 1 0 32H42" fill="none" stroke="#0e2230" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 72l13-11-13-11" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="slogan">با پیشران<br>کار را جلو ببر</span></div>
   <div class="showcase" aria-hidden="true"><img alt="" id="sc1"><img alt="" id="sc2"></div>
+  <div class="hbtns"><a class="btn" href="#products">دیدن محصولات</a><a class="btn ghost" href="#services">طراحی سایت و خدمات</a><a class="btn ghost" href="#cart" data-cart>درخواست دمو</a></div>
 </div>
 <div class="kpis"><div><b>۹</b><span>محصول آماده</span></div><div><b>۴</b><span>حوزه کاری</span></div><div><b>۵</b><span>نرم‌افزار</span></div><div><b>۴</b><span>برنامه اکسل</span></div></div></div>
 <main class="wrap">
